@@ -2,11 +2,11 @@
 
 The web admin panel for **Nanny Fairy**, a two-sided app where families find and book nannies (called *providers* in the code). Staff use it to see who has signed up, check who is subscribed, and approve community posts before they go live.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-Realtime%20Database-FFCA28?logo=firebase&logoColor=black)
-![Platform](https://img.shields.io/badge/platform-web-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Flutter](.github/badges/flutter.svg)
+![Dart](.github/badges/dart.svg)
+![Firebase](.github/badges/firebase-realtime-database.svg)
+![Platform](.github/badges/platform-web.svg)
+![License](.github/badges/license-mit.svg)
 
 ![Nanny Fairy project cover](docs/media/cover.webp)
 
